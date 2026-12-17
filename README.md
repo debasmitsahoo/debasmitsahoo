@@ -1,6 +1,6 @@
 # Debasmit Sahoo
 
-**Product Engineering Intern | Full Stack, Cloud & IoT Systems**
+**Product Engineer | Full Stack, Cloud & IoT Systems**
 
 📍 Bhubaneswar, India
 🌐 Portfolio → https://debasmit.com
