@@ -9,7 +9,7 @@
 
 ## About Me
 
-I'm a Product Engineering Intern at VireonTech, working on cloud-connected IoT platforms, telemetry systems, and production-grade digital products.
+I'm a Product Engineer at Vireon, working on cloud-connected IoT platforms, telemetry systems, and production-grade digital products.
 
 My work spans full-stack development, cloud infrastructure, database design, system architecture, and product development. I enjoy building solutions that connect devices, data, and people while focusing on scalability, maintainability, and real-world impact.
 
